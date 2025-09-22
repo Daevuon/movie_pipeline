@@ -1,0 +1,4 @@
+# Run every 1 minute
+* * * * * /app/run_pipeline.sh >> /app/log/netflix_logs.log 2>&1
+
+# Empty line required at end of cron file
